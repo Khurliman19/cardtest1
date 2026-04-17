@@ -20,6 +20,7 @@ func main() {
 
 	fmt.Println("Нормализованный номер:", card)
 	fmt.Println("Карта:", maskCard(card))
+	fmt.Println("Готово")
 }
 
 func maskCard(card string) string {
